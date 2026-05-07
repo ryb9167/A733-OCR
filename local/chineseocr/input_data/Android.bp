@@ -1,0 +1,7 @@
+
+prebuilt_etc {
+    name: "1.jpg",
+    vendor: true,
+    src: "1.jpg",
+    sub_dir: "input_data",
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+ocr-env/
+
+# 输出结果
+output/cloud/
+output/local/
+# Camera抓拍
+Camera/output/
+
+# 大文件（NPU模型/C++编译产物）
+local/chineseocr/build/
+local/chineseocr/model/
+local/chineseocr/npu_lib/
+local/chineseocr/OcrLite/
+
+# 系统文件
+*.swp
+*.swo
+*~
+.DS_Store

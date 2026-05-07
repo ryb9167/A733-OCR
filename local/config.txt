@@ -1,0 +1,15 @@
+# 本地NPU OCR配置文件
+
+# 模型目录路径
+MODEL_DIR = /home/orangepi/OCR/local/chineseocr/model/v3
+
+# 模型文件名（不含扩展名）
+DBNET_MODEL = dbnet_1024
+ANGLE_MODEL = angle_net
+CRNN_MODEL = crnn_lite_lstm_256
+
+# 字典文件
+KEYS_FILE = keys.txt
+
+# 是否输出带标注的可视化图片
+SAVE_VISUAL_IMAGE = true

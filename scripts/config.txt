@@ -1,0 +1,54 @@
+# 飞书机器人推送配置
+# 支持两种模式：
+#   1. webhook - 自定义机器人（需要在群里添加自定义机器人获取 Webhook URL）
+#   2. app_api - 应用机器人 API（使用 OpenClaw 已有的飞书应用）
+
+# 推送模式：webhook / app_api
+MODE = app_api
+
+# ===== 应用 API 模式配置（MODE = app_api）=====
+# 直接使用 OpenClaw 配置的飞书应用
+FEISHU_APP_ID = cli_a932a3457aa49bb6
+FEISHU_APP_SECRET = uPIKt6wgCjOoqzplH2iXTciEGH7CtQ3K
+
+# 消息接收者（必填）
+# 私聊：填 open_id（如 ou_xxx）
+# 群聊：填 chat_id（如 oc_xxx）
+FEISHU_RECEIVE_ID = ou_0f1153ecdcf0d993384d0a11b252a676
+
+# 接收者类型：open_id / chat_id
+FEISHU_RECEIVE_ID_TYPE = open_id
+
+# ===== Webhook 模式配置（MODE = webhook）=====
+# 获取方式：飞书群 → 设置 → 群机器人 → 添加自定义机器人 → 复制 Webhook 地址
+FEISHU_WEBHOOK_URL =
+
+# 机器人签名密钥（可选，如果机器人开启了签名校验则必填）
+FEISHU_WEBHOOK_SECRET =
+
+# ===== 消息配置 =====
+# 默认消息标题
+DEFAULT_TITLE = OCR 识别结果
+
+# 消息模板（仅 webhook 模式使用）
+# 可用变量：{title}, {content}, {timestamp}
+DEFAULT_TEMPLATE = 📋 **{title}**
+{content}
+
+⏰ {timestamp}
+
+# 消息类型：text / rich_text / card
+MESSAGE_TYPE = card
+
+# 是否 @所有人（仅群聊 + webhook 模式有效）
+AT_ALL = false
+
+# ===== 卡片元素配置 =====
+# 卡片中可以包含的元素：markdown（文本）、img（图片）、hr（分割线）、note（备注）
+# 元素顺序按配置文件中的顺序排列
+
+# 是否在卡片中包含图片（需要先上传）
+CARD_INCLUDE_IMAGE = false
+
+# 图片描述（alt text）
+CARD_IMAGE_ALT = 识别结果图片

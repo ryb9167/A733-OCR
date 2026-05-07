@@ -1,0 +1,21 @@
+# PaddleOCR 云端识别配置文件
+# 获取方式：https://aistudio.baidu.com/paddleocr/task
+# 点击左上角"API"，复制对应的 API_URL 和 TOKEN
+
+# 云端服务基础 URL（不含 /ocr 端点）
+SERVER_URL = https://h63dx7b2qfmde4v3.aistudio-app.com
+
+# 星河社区访问令牌
+ACCESS_TOKEN = 2f29e2506a4dc10617fe7386f301f6375fa74687
+
+# 识别语言类型：ch / en / ja / korean 等
+LANGUAGE = ch
+
+# 请求超时时间（秒）
+TIMEOUT = 60
+
+# 输出格式：json / txt
+OUTPUT_FORMAT = json
+
+# 是否输出带标注的图片（true / false）
+SAVE_VISUAL_IMAGE = true

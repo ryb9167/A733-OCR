@@ -1,0 +1,47 @@
+
+cc_binary {
+    name: "chineseocr",
+
+    vendor: true,
+    
+    cppflags: [
+        "-std=c++11",
+        "-fexceptions",
+    ],
+    
+    local_include_dirs: [
+        "./",
+        "./npu_lib",
+        "./OcrLite/include",
+    ],
+
+    srcs: [
+        "OcrLite/src/*.cpp",
+        "npu_lib/*.cpp",
+    ],
+
+    shared_libs: [
+        "libawnn.viplite",
+        "liblog",
+    ],
+
+    static_libs: [
+        "libawutils",
+        "libopencv",
+    ],
+
+    required: [
+        "angle_net.nb",
+        "crnn_lite_lstm_256.nb",
+        "dbnet_1024.nb",
+        "keys.txt",
+        "1.jpg",
+        "chineseocr.sh",
+    ],
+}
+
+sh_binary {
+    name: "chineseocr.sh",
+    src: "chineseocr.sh",
+    vendor: true,
+}
